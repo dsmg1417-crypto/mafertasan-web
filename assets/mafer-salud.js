@@ -61,6 +61,44 @@
     window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 10), { passive: true });
   }
 
+  // Desplegables: abiertos en computador, cerrados en celular para acortar la página
+  const mobile = window.matchMedia('(max-width: 640px)');
+  if (!mobile.matches) document.querySelectorAll('details[data-collapse-mobile]').forEach(d => { d.open = true; });
+  // Al llegar a un grupo de servicios o al formulario desde un enlace, se abre
+  const openTarget = hash => {
+    const el = hash && hash.length > 1 ? document.getElementById(hash.slice(1)) : null;
+    const d = el && (el.tagName === 'DETAILS' ? el : el.querySelector('details[data-collapse-mobile]'));
+    if (d) d.open = true;
+  };
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', () => openTarget(a.getAttribute('href'))));
+  openTarget(location.hash);
+
+  // Menú del celular
+  const navToggle = document.querySelector('.nav-toggle');
+  if (header && navToggle) {
+    const setNav = open => {
+      header.classList.toggle('nav-open', open);
+      navToggle.setAttribute('aria-expanded', String(open));
+      navToggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+    };
+    navToggle.addEventListener('click', () => setNav(!header.classList.contains('nav-open')));
+    header.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => setNav(false)));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && header.classList.contains('nav-open')) { setNav(false); navToggle.focus(); } });
+    document.addEventListener('click', e => { if (!header.contains(e.target)) setNav(false); });
+  }
+
+  // Botón flotante de WhatsApp: se oculta donde ya hay un botón visible (portada y contacto)
+  const float = document.querySelector('.wa-float');
+  const zones = ['.hero', '.contact'].map(s => document.querySelector(s)).filter(Boolean);
+  if (float && zones.length && 'IntersectionObserver' in window) {
+    const seen = new Set();
+    const floatObserver = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });
+      float.classList.toggle('is-hidden', seen.size > 0);
+    }, { threshold: 0.25 });
+    zones.forEach(z => floatObserver.observe(z));
+  }
+
   // Formulario: no guarda datos, solo prepara un mensaje en WhatsApp
   const form = document.getElementById('contact-form');
   if (!form) return;

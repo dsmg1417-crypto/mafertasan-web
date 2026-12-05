@@ -431,3 +431,254 @@ button,input,select,textarea{font:inherit}
   .js .about-photo.reveal:not(.in) .about-frame,.js .care-photo.reveal:not(.in) .care-img img{clip-path:none}
   .js .eyebrow.reveal::before,.js .reveal .eyebrow::before{transform:none}
 }
+
+/* ===== Segunda mejora: experiencia móvil compacta ===== */
+/* Menú móvil */
+.nav-toggle{display:none;width:44px;height:44px;margin-left:6px;border:1px solid rgba(27,77,56,.2);border-radius:12px;background:#fff;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.nav-toggle span{display:block;width:18px;height:2px;border-radius:2px;background:var(--forest);transition:transform .3s var(--ease),opacity .3s}
+.site-header.nav-open .nav-toggle span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.site-header.nav-open .nav-toggle span:nth-child(2){opacity:0}
+.site-header.nav-open .nav-toggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.nav-only-mobile{display:none}
+
+/* Desplegables: indicador */
+.chev{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--champ-soft);transition:transform .35s var(--ease),background .3s}
+.chev::before{content:"";width:8px;height:8px;border-right:2px solid var(--forest);border-bottom:2px solid var(--forest);transform:translateY(-2px) rotate(45deg)}
+details[open]>summary .chev{transform:rotate(180deg)}
+details>summary{list-style:none;cursor:pointer}
+details>summary::-webkit-details-marker{display:none}
+
+/* Servicios: cuatro grupos compactos */
+.svc-groups{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start;margin-bottom:26px}
+.svc-group{margin:0;background:#fff;border:1px solid rgba(27,77,56,.1);border-radius:var(--r);box-shadow:0 4px 16px rgba(10,36,25,.05);overflow:hidden;transition:box-shadow .4s var(--ease),border-color .4s}
+.svc-group[open]{border-color:rgba(184,149,95,.45)}
+.svc-group:hover{box-shadow:0 20px 44px rgba(10,36,25,.1)}
+.svc-sum{display:flex;align-items:center;gap:14px;padding:18px 20px}
+.svc-sum .svc-ico{width:48px;height:48px;margin:0;flex:none;box-shadow:0 0 0 4px #fff,0 0 0 5.5px rgba(184,149,95,.45)}
+.svc-sum .svc-ico .ico{width:22px;height:22px}
+.svc-sum-text{flex:1;min-width:0}
+.svc-sum-text b{display:block;font-family:var(--serif);font-weight:600;font-size:1.2rem;line-height:1.25;color:var(--night)}
+.svc-sum-text small{display:block;font-size:.86rem;line-height:1.4;color:var(--muted);margin-top:2px}
+.svc-group:hover .svc-ico,.svc-group[open] .svc-ico{background:var(--champ);color:var(--night)}
+.svc-list{list-style:none;margin:0;padding:0 20px 8px;border-top:1px solid var(--line)}
+.svc-item{display:grid;grid-template-columns:1fr auto;gap:2px 14px;align-items:center;padding:14px 0}
+.svc-item+.svc-item{border-top:1px dashed rgba(27,77,56,.14)}
+.svc-item h3{grid-column:1;margin:0;font-size:.98rem;line-height:1.3;color:var(--ink)}
+.svc-item p{grid-column:1;margin:0;font-size:.88rem;line-height:1.45;color:var(--muted)}
+.svc-link{grid-column:2;grid-row:1/span 2;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:99px;font-size:.85rem;font-weight:700;text-decoration:none;color:var(--wa-dark);background:rgba(31,154,82,.1);border:1px solid rgba(31,154,82,.25);white-space:nowrap;transition:background .3s,color .3s}
+.svc-link:hover{background:var(--wa);color:#fff;border-color:var(--wa)}
+.svc-link .ico{width:1.25em;height:1.25em}
+.svc-link-plain{color:var(--forest);background:var(--champ-soft);border-color:rgba(184,149,95,.5)}
+.svc-link-plain:hover{background:var(--forest);color:#fff;border-color:var(--forest)}
+
+/* Actividades de apoyo como desplegable */
+.care-panel>summary{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.care-panel>summary h3{margin:0}
+
+/* Quién te atiende: "conocer más" */
+.more>summary{display:inline-flex;align-items:center;gap:10px;font-weight:700;color:var(--forest);margin-bottom:12px}
+.more>summary .chev{width:24px;height:24px}
+.more p{color:var(--muted)}
+
+/* Formulario como desplegable */
+.form-wrap{min-width:0}
+.form-toggle{display:flex;align-items:center;gap:10px;padding:16px 20px;border-radius:18px;background:rgba(255,255,255,.08);border:1px solid rgba(217,193,154,.45);color:#fff;font-weight:700}
+.form-toggle .ico{color:var(--champ)}
+.form-toggle .chev{margin-left:auto;background:rgba(217,193,154,.2)}
+.form-toggle .chev::before{border-color:var(--champ)}
+.form-wrap[open]>.form-toggle{margin-bottom:14px}
+@media (min-width:641px){
+  .form-wrap>.form-toggle{display:none}
+  .more>summary{display:none}
+}
+
+/* Tableta */
+@media (max-width:1000px){
+  .svc-groups{grid-template-columns:1fr}
+}
+
+/* Celular: distribución compacta */
+@media (max-width:640px){
+  body{padding-bottom:0}
+  html{scroll-padding-top:70px}
+  h2{font-size:1.65rem}
+  .section-head{margin-bottom:22px}
+  .section-head p{font-size:.95rem;margin-bottom:0}
+  .eyebrow{font-size:.7rem;margin-bottom:8px}
+  .hide-mobile{display:none!important}
+
+  /* Cabecera con menú */
+  .nav{min-height:62px;gap:10px}
+  .brand-mark{width:36px;height:36px}
+  .wordmark b{font-size:1.25rem}
+  .nav .nav-wa{display:none}
+  .nav-toggle{display:flex;margin-left:auto}
+  .nav-only-mobile{display:block}
+  .nav-links{position:absolute;left:0;right:0;top:100%;display:flex;flex-direction:column;gap:0;margin:0;padding:6px 16px 12px;background:rgba(251,248,242,.98);border-bottom:1px solid rgba(184,149,95,.3);box-shadow:0 18px 30px rgba(10,36,25,.12);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s var(--ease),visibility .25s}
+  .site-header.nav-open .nav-links{opacity:1;visibility:visible;transform:none}
+  .nav-links a{padding:13px 4px;font-size:1rem;border-bottom:1px solid var(--line)}
+  .nav-links a:last-child{border-bottom:0}
+  .nav-links a::after{display:none}
+
+  /* Portada */
+  .hero{padding:28px 0 30px}
+  .hero::before{display:none}
+  .hero::after{width:220px;height:220px;right:-110px;top:-110px}
+  .hero h1{font-size:2.05rem}
+  .hero .lead{font-size:1rem;margin:12px 0 20px}
+  .hero-actions .btn-ghost{display:none}
+  .hero-note{margin-top:12px;font-size:.82rem}
+  .hero-visual{display:none}
+  .ribbon-list li{padding:10px 0;font-size:.98rem}
+
+  /* Confianza: su contenido ya aparece en la franja, Mayerli, pasos y contacto */
+  .trust{display:none}
+
+  /* Necesidades: cuadrícula 2 × 2 */
+  .needs{padding:30px 0}
+  .needs-head{margin-bottom:16px}
+  .needs-head h2{font-size:1.5rem}
+  .needs-head p{font-size:.92rem}
+  .needs-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .need{position:relative;flex-direction:column;align-items:flex-start;flex-wrap:nowrap;gap:10px;padding:14px 12px 14px;border-radius:18px}
+  .need-ico{width:38px;height:38px;border-radius:12px}
+  .need-ico .ico{width:20px;height:20px}
+  .need-text{flex:none;font-size:.9rem;line-height:1.3;padding-right:2px}
+  .need-cta{position:absolute;top:14px;right:12px;margin:0;padding:0;width:30px;height:30px;justify-content:center;background:var(--wa);color:#fff}
+  .need-cta .ico{width:17px;height:17px}
+  .need-cta-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+  /* Servicios */
+  .services{padding:34px 0}
+  .services::before{display:none}
+  .svc-groups{gap:10px;margin-bottom:16px}
+  .svc-group{border-radius:18px}
+  .svc-sum{padding:13px 14px;gap:12px}
+  .svc-sum .svc-ico{width:42px;height:42px}
+  .svc-sum .svc-ico .ico{width:20px;height:20px}
+  .svc-sum-text b{font-size:1.08rem}
+  .svc-sum-text small{font-size:.8rem}
+  .svc-list{padding:0 14px 4px}
+  .svc-item{grid-template-columns:1fr;padding:12px 0}
+  .svc-link{grid-column:1;grid-row:auto;justify-self:start;margin-top:8px;min-height:38px}
+  .notice{padding:13px 15px;border-radius:14px}
+  .notice p{font-size:.86rem}
+
+  /* Cuidado domiciliario */
+  .care{padding:34px 0}
+  .care-top{gap:20px}
+  .care-photo{max-width:none}
+  .care-img::before{display:none}
+  .care-img img{aspect-ratio:16/11;object-fit:cover;object-position:50% 20%;border-radius:20px}
+  .care-caption{margin-top:10px;padding:10px 12px;font-size:.8rem}
+  .care-intro p{font-size:.95rem;margin-bottom:.7em}
+  .care-sub{font-size:1.1rem;margin:16px 0 10px}
+  .modes{grid-template-columns:1fr 1fr;gap:10px}
+  .mode{padding:13px;border-radius:14px}
+  .mode-ico{width:32px;height:32px;margin-bottom:4px}
+  .mode-ico .ico{width:17px;height:17px}
+  .mode b{font-size:1.02rem}
+  .mode span:last-child{font-size:.82rem;line-height:1.4}
+  .mode-note{font-size:.86rem;margin-top:12px}
+  .care-bottom{gap:12px;margin-top:22px}
+  .care-panel{padding:16px 18px;border-radius:18px}
+  .care-panel h3{font-size:1.15rem}
+  .check-list{gap:9px;margin-top:12px}
+  .check-list li{font-size:.9rem;padding-left:30px}
+  .check-list li::before{width:20px;height:20px;background-size:11px}
+  .care-limits{padding:18px;gap:14px;border-radius:18px}
+  .care-limits h3{font-size:1.15rem}
+  .care-limits p{font-size:.9rem}
+
+  /* Quién te atiende: tarjeta horizontal */
+  .about{padding:34px 0}
+  .about::before{display:none}
+  .about-grid{gap:16px}
+  .about-photo{display:flex;align-items:center;gap:16px;width:100%;justify-self:stretch;padding:14px;border-radius:20px;background:var(--cream-2);border:1px solid rgba(184,149,95,.35)}
+  .about-frame{width:104px;flex:none;border-radius:50%;outline-offset:4px;outline-width:1.5px}
+  .about-frame,.js .about-photo.reveal:not(.in) .about-frame{clip-path:none}
+  .about-photo figcaption{margin:0;text-align:left}
+  .about-photo figcaption b{font-size:1.25rem}
+  .about-photo figcaption span{font-size:.72rem;letter-spacing:.1em}
+  .about-photo figcaption span::before,.about-photo figcaption span::after{display:none}
+  .about-photo .img-note{margin-top:4px;font-size:.7rem}
+  .about-copy p{font-size:.95rem;margin-bottom:.7em}
+  .about-copy .facts{display:none}
+  .about-copy blockquote{margin:14px 0 0;font-size:1.1rem;padding-left:16px}
+
+  /* Cómo trabajamos: línea de tiempo */
+  .how{padding:34px 0}
+  .steps{grid-template-columns:1fr;gap:0}
+  .steps::before{display:block;top:18px;bottom:18px;left:17px;right:auto;width:2px;height:auto;transform:scaleY(0);transform-origin:top;background:linear-gradient(180deg,var(--champ-deep),var(--champ))}
+  .steps.in::before{transform:scaleY(1)}
+  .step{background:none;border:0;border-radius:0;padding:0 0 18px 52px}
+  .step:last-child{padding-bottom:0}
+  .step-num{left:0;top:0;width:36px;height:36px;font-size:1.05rem;box-shadow:0 0 0 4px var(--sage)}
+  .step h3{font-size:1.02rem;margin:6px 0 2px}
+  .step p{font-size:.88rem}
+  .pay{margin-top:18px;padding:13px 15px;border-radius:14px}
+  .pay p{font-size:.86rem}
+
+  /* Preguntas */
+  .faq{padding:34px 0}
+  .faq-grid{gap:0}
+  .faq-list{gap:8px}
+  .faq details{padding:0 16px;border-radius:14px}
+  .faq summary{padding:13px 28px 13px 0;font-size:.93rem;line-height:1.35}
+  .faq details p{font-size:.88rem}
+
+  /* Contacto */
+  .contact{padding:34px 0 30px}
+  .contact-inner{gap:16px}
+  .contact-facts{margin-top:14px}
+  .contact-side .contact-wa{margin-top:18px}
+  .contact-wa{padding:14px 16px;gap:14px;border-radius:18px}
+  .contact-wa-ico{width:46px;height:46px}
+  .contact-wa-ico .ico{width:24px;height:24px}
+  .contact-wa-text{font-size:1.15rem}
+  .contact-wa small{font-size:.66rem}
+  .contact-form{padding:18px 16px;border-radius:18px}
+  .contact-form h3{font-size:1.2rem}
+  .form-intro{font-size:.86rem}
+  .form-grid{gap:10px}
+  .field{gap:4px}
+  .field label{font-size:.84rem}
+  .field input,.field select,.field textarea{min-height:46px;padding:10px 13px;border-radius:12px}
+  .field textarea{min-height:84px}
+  .form-small{font-size:.8rem;margin:12px 0 10px}
+  .consent{font-size:.84rem;margin-bottom:14px}
+
+  /* Pie */
+  .footer{padding:26px 0 86px}
+  .footer-top{gap:14px;padding-bottom:16px}
+  .footer-links{gap:18px}
+  .footer-note{margin:14px 0 4px;font-size:.8rem;line-height:1.5}
+
+  /* WhatsApp: un solo botón flotante, discreto */
+  .mobile-bar{display:none}
+  .wa-float{display:flex;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));height:56px;width:56px;padding:0;justify-content:center;transition:transform .3s var(--ease),opacity .3s,visibility .3s}
+  .wa-float span{display:none}
+  .wa-float .ico{width:56px;height:56px;padding:14px;background:none}
+  .wa-float.is-hidden{opacity:0;visibility:hidden;transform:translateY(12px)}
+}
+@media (max-width:350px){
+  .container{width:calc(100% - 24px)}
+  .hero h1{font-size:1.8rem}
+  .needs-grid{gap:8px}
+  .need{padding:12px 10px}
+  .need-text{font-size:.84rem}
+  .modes{grid-template-columns:1fr}
+  .contact-wa-text{font-size:1.02rem}
+}
+@media (max-width:640px){
+  .btn-lg{min-height:52px;padding:0 18px;font-size:.98rem;white-space:nowrap}
+  .contact-wa small{letter-spacing:.08em}
+  .form-toggle{padding:14px 16px;font-size:.95rem}
+}
+@media (max-width:350px){
+  .btn-lg{font-size:.92rem;padding:0 14px}
+  .form-toggle{font-size:.88rem;gap:8px}
+}
+.care-bottom>*,.contact-inner>*{min-width:0}
+@media (max-width:640px){.btn-lg.btn-block{white-space:normal;text-align:center;line-height:1.25}}
+@media (max-width:350px){.care-limits{padding:16px 14px}}
