@@ -7,10 +7,11 @@ Sitio web estático de **MAFER SALUD — Gestión y acompañamiento en salud**. 
 - `index.html`: página principal (una sola página con desplazamiento).
 - `privacidad.html`, `terminos.html`: aviso de privacidad y condiciones del servicio.
 - `assets/mafer-salud.css`: estilos.
-- `assets/mafer-salud.js`: menú móvil, enlaces de WhatsApp con mensaje por servicio y formulario que prepara el mensaje en WhatsApp (no guarda ni envía datos por sí mismo).
+- `assets/mafer-salud.js`: animaciones suaves, enlaces de WhatsApp con mensaje por servicio y formulario que prepara el mensaje en WhatsApp (no guarda ni envía datos por sí mismo).
 - `assets/mafer-salud-pieza.jpg`: pieza gráfica oficial (también se usa como imagen para redes sociales).
-- `assets/mayerli-acompanamiento.jpg`, `assets/mayerli-guzman.jpg`: recortes de la pieza oficial con la fotografía de Mayerli Guzmán.
-- `assets/favicon.svg`: icono del sitio.
+- `assets/mayerli-guzman.jpg` (Quién te atiende) y `assets/mayerli-cuidado.jpg` (cuidado domiciliario): imágenes ilustrativas generadas con IA y aprobadas por MAFER SALUD; en la página se identifican como «Imagen ilustrativa». La portada usa una composición gráfica sin fotografía. Las versiones `-640.jpg` son copias reducidas para celulares (el navegador elige el tamaño con `srcset`).
+- `assets/mayerli-acompanamiento.jpg`: recorte anterior de la pieza oficial (ya no se usa en la página).
+- `assets/favicon.svg`: icono del sitio (símbolo «Caminamos juntos»).
 
 ## Contacto
 

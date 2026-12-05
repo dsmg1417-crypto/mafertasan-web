@@ -1,10 +1,10 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#174b35">
-  <title>MAFER SALUD | Gestión y acompañamiento en salud</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a2419">
+<title>MAFER SALUD | Gestión y acompañamiento en salud</title>
   <meta name="description" content="MAFER SALUD ofrece orientación y acompañamiento en gestiones de salud, EPS, citas médicas y cuidado domiciliario en Bogotá y Colombia.">
   <link rel="canonical" href="https://mafertasan.vercel.app/">
   <meta property="og:title" content="MAFER SALUD · A tu lado en cada trámite">
@@ -12,234 +12,289 @@
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://mafertasan.vercel.app/assets/mafer-salud-pieza.jpg">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/mafer-salud.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"MAFER SALUD","url":"https://mafertasan.vercel.app/","telephone":"+57 322 767 8234","description":"Gestión y acompañamiento en salud y cuidado domiciliario.","areaServed":[{"@type":"City","name":"Bogotá, D. C."},{"@type":"Country","name":"Colombia"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/mafer-salud.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-  <!-- Iconos SVG reutilizables -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <defs>
-      <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.1-1.34A9.9 9.9 0 1 0 12.04 2Zm0 18.1c-1.5 0-2.97-.4-4.25-1.17l-.3-.18-3.03.8.8-2.95-.2-.31a8.2 8.2 0 1 1 6.98 3.81Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.22-.09-.39-.13-.55.12-.17.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.04-.38-1.98-1.22a7.4 7.4 0 0 1-1.37-1.7c-.14-.25 0-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.13-.55-1.34-.76-1.83-.2-.48-.4-.42-.55-.42h-.47a.9.9 0 0 0-.65.3c-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.74 2.65 4.2 3.72.59.25 1.05.4 1.4.52.6.19 1.13.16 1.56.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.1-.23-.17-.48-.29Z"/></symbol>
-      <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h2M14 14h2M8 17.5h2"/></g></symbol>
-      <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12.5" r="8.5"/><path d="M12 8v4.8l3 1.8M4.5 4.5 7 3M19.5 4.5 17 3"/></g></symbol>
-      <symbol id="i-hands" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="7" r="3"/><circle cx="16.5" cy="8" r="2.5"/><path d="M2.5 20c0-3.3 2.5-6 5.5-6s5.5 2.7 5.5 6M13.5 14.3c.9-.5 1.9-.8 3-.8 2.8 0 5 2.4 5 5.5"/></g></symbol>
-      <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8 19.5 6v5.5c0 4.6-3.2 8.4-7.5 9.7-4.3-1.3-7.5-5.1-7.5-9.7V6Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></g></symbol>
-      <symbol id="i-swap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14l-3.5-3.5M20 16H6l3.5 3.5"/></g></symbol>
-      <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></g></symbol>
-      <symbol id="i-refresh" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.6-4.5M4 4v3.5h3.5M4 13a8 8 0 0 0 14.6 4.5M20 20v-3.5h-3.5"/></g></symbol>
-      <symbol id="i-megaphone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10v4a1.5 1.5 0 0 0 1.5 1.5h2L15 20V4L7 8.5H5A1.5 1.5 0 0 0 3.5 10ZM7 15.5l1 4.5M18.5 9a4 4 0 0 1 0 6"/></g></symbol>
-      <symbol id="i-scale" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v17M7.5 20.5h9M5 6.5h14M5 6.5 2.5 13a3 3 0 0 0 5 0Zm14 0L16.5 13a3 3 0 0 0 5 0Z"/></g></symbol>
-      <symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 12 4l8.5 7M5.5 9.5V20h13V9.5"/><path d="M12 17.5s-3-1.8-3-3.8a1.6 1.6 0 0 1 3-.8 1.6 1.6 0 0 1 3 .8c0 2-3 3.8-3 3.8Z"/></g></symbol>
-      <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></symbol>
-      <symbol id="i-tick" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
-      <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></g></symbol>
-      <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></g></symbol>
-      <symbol id="i-card" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/></g></symbol>
-      <symbol id="i-logo" viewBox="0 0 48 48"><rect width="48" height="48" rx="14" fill="#174b35"/><path d="M11 35V15.5l13 13 13-13V35" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M37 6.5v9M32.5 11h9" stroke="#c5a15b" stroke-width="3.4" stroke-linecap="round"/></symbol>
-    </defs>
-  </svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo" viewBox="0 0 64 64"><circle cx="24" cy="14" r="7" style="fill:var(--lg-main)"/><path d="M12 57V38a12 12 0 0 1 24 0v19z" style="fill:var(--lg-main)"/><circle cx="42" cy="25" r="6" style="fill:var(--lg-gold)"/><path d="M31 57V45a11 11 0 0 1 22 0v12z" style="fill:var(--lg-gold);stroke:var(--lg-bg);paint-order:stroke" stroke-width="4" stroke-linejoin="round"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.1-1.34A9.9 9.9 0 1 0 12.04 2Zm0 18.1c-1.5 0-2.97-.4-4.25-1.17l-.3-.18-3.03.8.8-2.95-.2-.31a8.2 8.2 0 1 1 6.98 3.81Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.22-.09-.39-.13-.55.12-.17.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.04-.38-1.98-1.22a7.4 7.4 0 0 1-1.37-1.7c-.14-.25 0-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.13-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3c-.22.25-.86.84-.86 2.04 0 1.2.88 2.37 1 2.53.12.17 1.73 2.64 4.2 3.7.58.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.15-1.17-.06-.1-.23-.17-.48-.29Z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h2M14 14h2M8 17.5h2"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12.5" r="8.5"/><path d="M12 8v4.8l3 1.8M4.5 4.5 7 3M19.5 4.5 17 3"/></g></symbol>
+    <symbol id="i-hands" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="7" r="3"/><circle cx="16.5" cy="8" r="2.5"/><path d="M2.5 20c0-3.3 2.5-6 5.5-6s5.5 2.7 5.5 6M13.5 14.3c.9-.5 1.9-.8 3-.8 2.8 0 5 2.4 5 5.5"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8 19.5 6v5.5c0 4.6-3.2 8.4-7.5 9.7-4.3-1.3-7.5-5.1-7.5-9.7V6Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></g></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14l-3.5-3.5M20 16H6l3.5 3.5"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></g></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.6-4.5M4 4v3.5h3.5M4 13a8 8 0 0 0 14.6 4.5M20 20v-3.5h-3.5"/></g></symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10v4a1.5 1.5 0 0 0 1.5 1.5h2L15 20V4L7 8.5H5A1.5 1.5 0 0 0 3.5 10ZM7 15.5l1 4.5M18.5 9a4 4 0 0 1 0 6"/></g></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v17M7.5 20.5h9M5 6.5h14M5 6.5 2.5 13a3 3 0 0 0 5 0Zm14 0L16.5 13a3 3 0 0 0 5 0Z"/></g></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 12 4l8.5 7M5.5 9.5V20h13V9.5"/><path d="M12 17.5s-3-1.8-3-3.8a1.6 1.6 0 0 1 3-.8 1.6 1.6 0 0 1 3 .8c0 2-3 3.8-3 3.8Z"/></g></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4.5" width="14" height="16.5" rx="2.5"/><path d="M9 4.5V3.5h6v1M12 9v4.5M12 16.6v.1"/></g></symbol>
+    <symbol id="i-hourglass" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3h11M6.5 21h11M7.5 3c0 4.5 4.5 6 4.5 9s-4.5 4.5-4.5 9M16.5 3c0 4.5-4.5 6-4.5 9s4.5 4.5 4.5 9"/><path d="M9.5 19h5"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+    <symbol id="i-tick" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></g></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></g></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/></g></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c0-4 3.4-6.5 7.5-6.5s7.5 2.5 7.5 6.5"/></g></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="13" height="12" rx="2.5"/><path d="m15.5 10.5 6-3.5v10l-6-3.5"/></g></symbol>
+    <symbol id="i-handshake" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12 6 8.5l3 1 3-2.5 3 .5 3.5 3.5"/><path d="M21.5 12 18 15.5M2.5 12l5.5 5.5c.7.7 1.8.7 2.5 0l1-1M9 14l2 2M11 12l3 3M13 10.5l3 3"/></g></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></symbol>
+  </defs>
+</svg>
 
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+<a class="skip" href="#contenido">Saltar al contenido</a>
 
-  <div class="topbar"><div class="container topbar-inner">
-    <span><svg class="ico"><use href="#i-pin"/></svg> Atención presencial en Bogotá D. C.</span>
-    <span>Orientación virtual disponible en Colombia</span>
-  </div></div>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="#inicio" aria-label="MAFER SALUD, inicio">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#logo"/></svg>
+      <span class="wordmark"><b>MAFER</b><i>SALUD</i></span>
+    </a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#servicios">Servicios</a><a href="#cuidado">Cuidado en casa</a><a href="#mayerli">Quién te atiende</a><a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="btn btn-wa btn-sm" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por un servicio de salud." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+  </div>
+</header>
 
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a class="brand" href="#inicio" aria-label="MAFER SALUD, inicio">
-        <svg class="brand-mark" aria-hidden="true"><use href="#i-logo"/></svg>
-        <span class="brand-text">MAFER SALUD<small>Gestión y acompañamiento en salud</small></span>
-      </a>
-      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
-      <nav class="nav-links" id="menu" aria-label="Navegación principal">
-        <a href="#servicios">Servicios</a>
-        <a href="#cuidado">Cuidado en casa</a>
-        <a href="#mayerli">Quién te atiende</a>
-        <a href="#como-trabajamos">Cómo trabajamos</a>
-        <a href="#preguntas">Preguntas</a>
-        <a class="btn btn-wa btn-sm" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por un servicio de salud." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> WhatsApp</a>
-      </nav>
+<main id="contenido">
+<!-- PORTADA -->
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow reveal">Tu salud, nuestra prioridad</span>
+      <h1 class="reveal">Gestión y acompañamiento en salud, <em>con trato humano.</em></h1>
+      <p class="lead reveal">Te orientamos en trámites de salud, citas médicas, autorizaciones y procesos de EPS. Acompañamos a pacientes y familias con respeto y claridad en cada paso.</p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-wa btn-lg" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por un servicio de salud." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Escríbenos por WhatsApp</a>
+        <a class="btn btn-ghost btn-lg" href="#servicios">Ver servicios <svg class="ico"><use href="#i-arrow"/></svg></a>
+      </div>
+      <p class="hero-note reveal"><svg class="ico"><use href="#i-info"/></svg> Respuesta por WhatsApp: cuéntanos de forma general qué necesitas.</p>
     </div>
-  </header>
+    <div class="hero-visual reveal">
+      <svg class="hero-symbol" viewBox="0 0 64 64" aria-hidden="true"><use href="#logo"/></svg>
+      <nav class="hero-card" aria-label="En qué te acompañamos">
+        <p class="hero-card-title">¿En qué te acompañamos?</p>
+        <a class="hero-row" href="#servicios"><span class="hero-row-ico"><svg class="ico"><use href="#i-calendar"/></svg></span><span><b>Citas y cirugías</b>Agendamiento, adelanto y acompañamiento</span><svg class="ico go"><use href="#i-arrow"/></svg></a>
+        <a class="hero-row" href="#servicios"><span class="hero-row-ico"><svg class="ico"><use href="#i-check"/></svg></span><span><b>Autorizaciones y EPS</b>Autorizaciones, portabilidad y trámites</span><svg class="ico go"><use href="#i-arrow"/></svg></a>
+        <a class="hero-row" href="#servicios"><span class="hero-row-ico"><svg class="ico"><use href="#i-megaphone"/></svg></span><span><b>Quejas y derechos</b>Reclamaciones y orientación</span><svg class="ico go"><use href="#i-arrow"/></svg></a>
+        <a class="hero-row" href="#cuidado"><span class="hero-row-ico"><svg class="ico"><use href="#i-home"/></svg></span><span><b>Cuidado en casa</b>Acompañamiento por horas o por días</span><svg class="ico go"><use href="#i-arrow"/></svg></a>
+      </nav>
+      <p class="hero-badge"><svg class="ico"><use href="#i-pin"/></svg><span><b>Bogotá D. C.</b> presencial · <b>Colombia</b> virtual</span></p>
+    </div>
+  </div>
+</section>
 
-  <main id="contenido">
-    <!-- PORTADA -->
-    <section class="hero" id="inicio">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="eyebrow">Tu salud, nuestra prioridad</span>
-          <h1>Gestión y acompañamiento en salud, <em>con trato humano.</em></h1>
-          <p class="lead">Te orientamos en trámites de salud, citas médicas, autorizaciones y procesos de EPS. Acompañamos a pacientes y familias con respeto y claridad en cada paso.</p>
-          <div class="hero-actions">
-            <a class="btn btn-wa btn-lg" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por un servicio de salud." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Escríbenos por WhatsApp</a>
-            <a class="btn btn-ghost btn-lg" href="#servicios">Ver servicios <svg class="ico"><use href="#i-arrow"/></svg></a>
-          </div>
-          <ul class="hero-points">
-            <li><svg class="ico"><use href="#i-tick"/></svg> Te atiende Mayerli Guzmán, auxiliar de enfermería</li>
-            <li><svg class="ico"><use href="#i-tick"/></svg> Presencial en Bogotá D. C. · virtual en Colombia</li>
-            <li><svg class="ico"><use href="#i-tick"/></svg> Alcance, condiciones y pago acordados antes de iniciar</li>
-          </ul>
-        </div>
-        <figure class="hero-visual">
-          <img src="assets/mayerli-acompanamiento.jpg" width="775" height="490" alt="Mayerli Guzmán, responsable de MAFER SALUD, abrazando a una paciente adulta mayor" fetchpriority="high">
-          <figcaption class="hero-badge">
-            <svg class="brand-mark sm" aria-hidden="true"><use href="#i-logo"/></svg>
-            <span><b>A tu lado en cada trámite</b>Mayerli Guzmán · MAFER SALUD</span>
-          </figcaption>
-        </figure>
+<!-- FRANJA DE SERVICIOS -->
+<section class="ribbon" aria-label="Resumen de servicios y cobertura">
+  <div class="ribbon-viewport">
+    <div class="ribbon-track">
+      <ul class="ribbon-list">
+        <li>Gestión de citas médicas</li><li>Autorizaciones y trámites EPS</li><li>Orientación en derechos en salud</li><li>Acompañamiento a pacientes y familias</li><li>Cuidado domiciliario por horas o días</li><li>Bogotá D. C. presencial</li><li>Colombia virtual</li>
+      </ul>
+      <ul class="ribbon-list" aria-hidden="true">
+        <li>Gestión de citas médicas</li><li>Autorizaciones y trámites EPS</li><li>Orientación en derechos en salud</li><li>Acompañamiento a pacientes y familias</li><li>Cuidado domiciliario por horas o días</li><li>Bogotá D. C. presencial</li><li>Colombia virtual</li>
+      </ul>
+    </div>
+  </div>
+  <button class="ribbon-toggle" type="button" aria-pressed="false" aria-label="Pausar el movimiento de la franja"><span class="ribbon-pause" aria-hidden="true"></span></button>
+</section>
+
+<!-- CONFIANZA -->
+<section class="trust" aria-label="Por qué confiar en MAFER SALUD">
+  <div class="container trust-grid">
+    <div class="trust-item reveal"><span class="trust-ico"><svg class="ico"><use href="#i-user"/></svg></span><p><b>Te atiende Mayerli Guzmán</b>Auxiliar de enfermería y responsable del servicio</p></div>
+    <div class="trust-item reveal"><span class="trust-ico"><svg class="ico"><use href="#i-pin"/></svg></span><p><b>Presencial en Bogotá D. C.</b>Diligencias acordadas previamente</p></div>
+    <div class="trust-item reveal"><span class="trust-ico"><svg class="ico"><use href="#i-video"/></svg></span><p><b>Virtual en Colombia</b>Orientación desde otras ciudades</p></div>
+    <div class="trust-item reveal"><span class="trust-ico"><svg class="ico"><use href="#i-handshake"/></svg></span><p><b>Condiciones claras</b>Alcance y pago acordados antes de iniciar</p></div>
+  </div>
+</section>
+
+<!-- NECESIDADES -->
+<section class="needs" aria-labelledby="needs-title">
+  <div class="container">
+    <div class="needs-head reveal">
+      <h2 id="needs-title">¿Qué necesitas hoy?</h2>
+      <p>Elige tu situación y escríbenos con un mensaje ya preparado.</p>
+    </div>
+    <div class="needs-grid">
+      <a class="need reveal" href="https://wa.me/573227678234" data-wa="Hola, necesito ayuda para conseguir una cita médica o adelantarla." target="_blank" rel="noopener"><span class="need-ico"><svg class="ico"><use href="#i-calendar"/></svg></span><span class="need-text">Necesito una cita o adelantarla</span><span class="need-cta"><svg class="ico"><use href="#i-wa"/></svg> Escribir</span></a>
+      <a class="need reveal" href="https://wa.me/573227678234" data-wa="Hola, no me autorizan una cirugía y necesito orientación con la gestión." target="_blank" rel="noopener"><span class="need-ico"><svg class="ico"><use href="#i-clipboard"/></svg></span><span class="need-text">No me autorizan una cirugía</span><span class="need-cta"><svg class="ico"><use href="#i-wa"/></svg> Escribir</span></a>
+      <a class="need reveal" href="https://wa.me/573227678234" data-wa="Hola, mi autorización o tratamiento está pendiente y necesito orientación." target="_blank" rel="noopener"><span class="need-ico"><svg class="ico"><use href="#i-hourglass"/></svg></span><span class="need-text">Mi autorización o tratamiento está pendiente</span><span class="need-cta"><svg class="ico"><use href="#i-wa"/></svg> Escribir</span></a>
+      <a class="need reveal" href="https://wa.me/573227678234" data-wa="Hola, un familiar necesita cuidado en casa y quiero consultar por el servicio de cuidado domiciliario." target="_blank" rel="noopener"><span class="need-ico"><svg class="ico"><use href="#i-home"/></svg></span><span class="need-text">Un familiar necesita cuidado en casa</span><span class="need-cta"><svg class="ico"><use href="#i-wa"/></svg> Escribir</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="services" id="servicios">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Servicios de salud</span>
+      <h2>Apoyo en las gestiones <em>que necesitas</em></h2>
+      <p>Cuéntanos qué trámite deseas realizar y te orientamos sobre los pasos y requisitos que correspondan.</p>
+    </div>
+
+    <div class="svc-group">
+      <div class="svc-group-head reveal"><span class="svc-group-num">01</span><div><h3>Citas y cirugías</h3><p>Cuando la cita no llega, se demora o necesitas compañía.</p></div></div>
+      <div class="svc-grid">
+        <article class="svc reveal"><span class="svc-ico"><svg class="ico"><use href="#i-calendar"/></svg></span><h4>Agendamiento de citas médicas</h4><p>Acompañamiento para solicitar citas por los canales disponibles.</p><a class="svc-btn" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por el servicio de agendamiento de citas médicas." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
+        <article class="svc reveal"><span class="svc-ico"><svg class="ico"><use href="#i-clock"/></svg></span><h4>Adelanto de citas y cirugías</h4><p>Revisión de alternativas disponibles y orientación en la gestión con la entidad responsable.</p><a class="svc-btn" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por el servicio de adelanto de citas o cirugías." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
+        <article class="svc reveal"><span class="svc-ico"><svg class="ico"><use href="#i-hands"/></svg></span><h4>Acompañamiento a citas médicas</h4><p>Apoyo y acompañamiento acordado para que te sientas orientado durante tu cita.</p><a class="svc-btn" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por el servicio de acompañamiento a citas médicas." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
       </div>
-    </section>
+    </div>
 
-    <!-- NECESIDADES FRECUENTES -->
-    <section class="needs" aria-labelledby="needs-title">
-      <div class="container">
-        <h2 id="needs-title" class="needs-title">¿En qué te podemos acompañar hoy?</h2>
-        <div class="needs-grid">
-          <a class="need" href="https://wa.me/573227678234" data-wa="Hola, necesito ayuda para agendar o adelantar una cita médica." target="_blank" rel="noopener"><svg class="ico"><use href="#i-calendar"/></svg><span>Necesito una cita o adelantarla</span><svg class="ico go"><use href="#i-arrow"/></svg></a>
-          <a class="need" href="https://wa.me/573227678234" data-wa="Hola, necesito orientación con una autorización de salud." target="_blank" rel="noopener"><svg class="ico"><use href="#i-check"/></svg><span>Mi autorización no avanza</span><svg class="ico go"><use href="#i-arrow"/></svg></a>
-          <a class="need" href="https://wa.me/573227678234" data-wa="Hola, tengo un trámite de salud represado y necesito orientación." target="_blank" rel="noopener"><svg class="ico"><use href="#i-refresh"/></svg><span>Tengo un trámite represado</span><svg class="ico go"><use href="#i-arrow"/></svg></a>
-          <a class="need" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por el servicio de cuidado domiciliario." target="_blank" rel="noopener"><svg class="ico"><use href="#i-home"/></svg><span>Un familiar necesita cuidado en casa</span><svg class="ico go"><use href="#i-arrow"/></svg></a>
-        </div>
+    <div class="svc-group">
+      <div class="svc-group-head reveal"><span class="svc-group-num">02</span><div><h3>Autorizaciones, EPS y trámites</h3><p>Cuando un trámite no avanza o no sabes por dónde empezar.</p></div></div>
+      <div class="svc-grid">
+        <article class="svc reveal"><span class="svc-ico"><svg class="ico"><use href="#i-check"/></svg></span><h4>Autorizaciones de salud</h4><p>Orientación para organizar solicitudes y consultar los canales de autorización.</p><a class="svc-btn" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por el servicio de gestión de autorizaciones." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
+        <article class="svc reveal"><span class="svc-ico"><svg class="ico"><use href="#i-refresh"/></svg></span><h4>Trámites de salud represados</h4><p>Revisión de gestiones pendientes y orientación sobre los pasos que puedes consultar.</p><a class="svc-btn" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por un trámite de salud represado." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
+        <article class="svc reveal"><span class="svc-ico"><svg class="ico"><use href="#i-swap"/></svg></span><h4>Portabilidad de EPS</h4><p>Acompañamiento administrativo para revisar y tramitar solicitudes de portabilidad.</p><a class="svc-btn" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por el servicio de portabilidad de EPS." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
+        <article class="svc reveal"><span class="svc-ico"><svg class="ico"><use href="#i-pin"/></svg></span><h4>Trámites presenciales de salud</h4><p>Apoyo en diligencias de salud acordadas previamente en Bogotá D. C.</p><a class="svc-btn" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por un trámite presencial de salud en Bogotá." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
       </div>
-    </section>
+    </div>
 
-    <!-- SERVICIOS -->
-    <section class="section" id="servicios">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Servicios de salud</span>
-          <h2>Apoyo en las gestiones que necesitas</h2>
-          <p>Cuéntanos qué trámite deseas realizar y te orientamos sobre los pasos y requisitos que correspondan.</p>
-        </div>
-        <div class="service-grid">
-          <article class="service-card"><span class="service-icon"><svg class="ico"><use href="#i-calendar"/></svg></span><h3>Agendamiento de citas médicas</h3><p>Acompañamiento para solicitar citas por los canales disponibles.</p><a class="service-link" href="https://wa.me/573227678234" data-wa-service="Agendamiento de citas médicas" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
-          <article class="service-card"><span class="service-icon"><svg class="ico"><use href="#i-clock"/></svg></span><h3>Adelanto de citas y cirugías</h3><p>Revisión de alternativas disponibles y orientación en la gestión con la entidad responsable.</p><a class="service-link" href="https://wa.me/573227678234" data-wa-service="Adelanto de citas o cirugías" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
-          <article class="service-card"><span class="service-icon"><svg class="ico"><use href="#i-hands"/></svg></span><h3>Acompañamiento a citas médicas</h3><p>Apoyo y acompañamiento acordado para que te sientas orientado durante tu cita.</p><a class="service-link" href="https://wa.me/573227678234" data-wa-service="Acompañamiento a citas médicas" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
-          <article class="service-card"><span class="service-icon"><svg class="ico"><use href="#i-check"/></svg></span><h3>Autorizaciones de salud</h3><p>Orientación para organizar solicitudes y consultar los canales de autorización.</p><a class="service-link" href="https://wa.me/573227678234" data-wa-service="Gestión de autorizaciones" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
-          <article class="service-card"><span class="service-icon"><svg class="ico"><use href="#i-swap"/></svg></span><h3>Portabilidad de EPS</h3><p>Acompañamiento administrativo para revisar y tramitar solicitudes de portabilidad.</p><a class="service-link" href="https://wa.me/573227678234" data-wa-service="Portabilidad de EPS" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
-          <article class="service-card"><span class="service-icon"><svg class="ico"><use href="#i-pin"/></svg></span><h3>Trámites presenciales de salud</h3><p>Apoyo en diligencias de salud acordadas previamente en Bogotá D. C.</p><a class="service-link" href="https://wa.me/573227678234" data-wa-service="Trámite presencial de salud" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
-          <article class="service-card"><span class="service-icon"><svg class="ico"><use href="#i-refresh"/></svg></span><h3>Trámites de salud represados</h3><p>Revisión de gestiones pendientes y orientación sobre los pasos que puedes consultar.</p><a class="service-link" href="https://wa.me/573227678234" data-wa-service="Trámite de salud represado" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
-          <article class="service-card"><span class="service-icon"><svg class="ico"><use href="#i-megaphone"/></svg></span><h3>Quejas y reclamaciones de salud</h3><p>Apoyo para organizar solicitudes y consultar su seguimiento ante la entidad responsable.</p><a class="service-link" href="https://wa.me/573227678234" data-wa-service="Queja o reclamación de salud" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
-          <article class="service-card"><span class="service-icon"><svg class="ico"><use href="#i-scale"/></svg></span><h3>Orientación sobre derechos en salud</h3><p>Acompañamiento administrativo para organizar solicitudes y documentos relacionados con el acceso a servicios de salud.</p><a class="service-link" href="https://wa.me/573227678234" data-wa-service="Orientación sobre derechos en salud" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
-        </div>
-        <div class="notice"><svg class="ico"><use href="#i-info"/></svg><p><strong>Alcance:</strong> MAFER SALUD brinda orientación y acompañamiento administrativo. Las decisiones sobre citas, autorizaciones, cirugías y respuestas corresponden a las entidades responsables.</p></div>
+    <div class="svc-group">
+      <div class="svc-group-head reveal"><span class="svc-group-num">03</span><div><h3>Quejas y derechos en salud</h3><p>Cuando necesitas presentar una solicitud o conocer tus opciones.</p></div></div>
+      <div class="svc-grid two">
+        <article class="svc reveal"><span class="svc-ico"><svg class="ico"><use href="#i-megaphone"/></svg></span><h4>Quejas y reclamaciones de salud</h4><p>Apoyo para organizar solicitudes y consultar su seguimiento ante la entidad responsable.</p><a class="svc-btn" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por el servicio de quejas y reclamaciones de salud." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
+        <article class="svc reveal"><span class="svc-ico"><svg class="ico"><use href="#i-scale"/></svg></span><h4>Orientación sobre derechos en salud</h4><p>Acompañamiento administrativo para organizar solicitudes y documentos relacionados con el acceso a servicios de salud.</p><a class="svc-btn" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por el servicio de orientación sobre derechos en salud." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar por WhatsApp</a></article>
       </div>
-    </section>
+    </div>
 
-    <!-- CUIDADO DOMICILIARIO -->
-    <section class="section care" id="cuidado">
-      <div class="container">
-        <div class="section-head light">
-          <span class="eyebrow">Acompañamiento domiciliario</span>
-          <h2>Cuidado y acompañamiento domiciliario</h2>
-          <p>Apoyo cotidiano para personas mayores, pacientes con dependencia funcional y quienes requieren asistencia en sus actividades diarias.</p>
+    <div class="notice reveal"><svg class="ico"><use href="#i-info"/></svg><p><strong>Alcance:</strong> MAFER SALUD brinda orientación y acompañamiento administrativo. Las decisiones sobre citas, autorizaciones, cirugías y respuestas corresponden a las entidades responsables.</p></div>
+  </div>
+</section>
+
+<!-- CUIDADO DOMICILIARIO -->
+<section class="care" id="cuidado">
+  <div class="container">
+    <div class="care-top">
+      <figure class="care-photo reveal">
+        <div class="care-img"><img src="assets/mayerli-cuidado.jpg" srcset="assets/mayerli-cuidado-640.jpg 640w, assets/mayerli-cuidado.jpg 960w" sizes="(max-width: 1000px) 92vw, 470px" width="960" height="1050" decoding="async" alt="Imagen ilustrativa de acompañamiento a una persona adulta mayor" loading="lazy"></div>
+        <figcaption class="care-caption"><svg class="ico"><use href="#i-info"/></svg><span><b>Imagen ilustrativa.</b> El servicio corresponde a cuidado y acompañamiento básico en el hogar; no incluye procedimientos clínicos.</span></figcaption>
+      </figure>
+      <div class="care-intro">
+        <span class="eyebrow light reveal">Acompañamiento domiciliario</span>
+        <h2 class="reveal">Cuidado y acompañamiento <em>domiciliario</em></h2>
+        <p class="reveal">Apoyo cotidiano para personas mayores, pacientes con dependencia funcional y quienes requieren asistencia en sus actividades diarias.</p>
+        <p class="reveal">En MAFER SALUD ofrecemos servicios de cuidador domiciliario por horas o por días, brindando apoyo, atención y acompañamiento en el hogar.</p>
+        <h3 class="care-sub reveal">Modalidades de atención</h3>
+        <div class="modes">
+          <div class="mode reveal"><span class="mode-ico"><svg class="ico"><use href="#i-clock"/></svg></span><b>Por horas</b><span>Atención acordada según la necesidad de cada familia.</span></div>
+          <div class="mode reveal"><span class="mode-ico"><svg class="ico"><use href="#i-sun"/></svg></span><b>Por días</b><span>Acompañamiento en jornadas previamente coordinadas.</span></div>
         </div>
-        <div class="care-grid">
-          <article class="care-panel">
-            <h3>¿En qué consiste?</h3>
-            <p>En MAFER SALUD ofrecemos servicios de cuidador domiciliario por horas o por días, brindando apoyo, atención y acompañamiento en el hogar.</p>
-            <ul class="check-list">
-              <li>Apoyo en la alimentación.</li>
-              <li>Asistencia en el aseo y cuidado personal.</li>
-              <li>Acompañamiento y compañía en el hogar.</li>
-              <li>Apoyo en la movilidad y desplazamientos dentro del domicilio.</li>
-              <li>Recordatorio y apoyo para la toma de medicamentos previamente formulados, siguiendo las indicaciones establecidas.</li>
-              <li>Apoyo en las actividades básicas de la vida diaria.</li>
-            </ul>
-          </article>
-          <div class="care-side">
-            <h3>Modalidades de atención</h3>
-            <div class="modalities">
-              <div class="modality"><strong>Por horas</strong><span>Atención acordada según la necesidad de cada familia.</span></div>
-              <div class="modality"><strong>Por días</strong><span>Acompañamiento en jornadas previamente coordinadas.</span></div>
-              <div class="modality"><strong>Según cada familia</strong><span>La modalidad se conversa antes de iniciar el servicio.</span></div>
-            </div>
-            <div class="notice on-dark"><svg class="ico"><use href="#i-info"/></svg><p><strong>Importante:</strong> Este servicio corresponde a cuidado y acompañamiento básico; no sustituye la atención de enfermería ni los servicios médicos especializados.</p></div>
-            <a class="btn btn-gold btn-lg" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por el servicio de cuidado domiciliario." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar cuidado domiciliario</a>
-          </div>
-        </div>
+        <p class="mode-note reveal"><svg class="ico"><use href="#i-handshake"/></svg> <span><b>Según cada familia:</b> la modalidad se conversa antes de iniciar el servicio.</span></p>
       </div>
-    </section>
+    </div>
 
-    <!-- QUIÉN TE ATIENDE -->
-    <section class="section" id="mayerli">
-      <div class="container about-grid">
-        <figure class="about-photo">
-          <img src="assets/mayerli-guzman.jpg" width="412" height="577" alt="Mayerli Guzmán, auxiliar de enfermería y responsable de MAFER SALUD" loading="lazy">
-          <figcaption><b>Mayerli Guzmán</b>Auxiliar de enfermería · MAFER SALUD</figcaption>
-        </figure>
-        <div class="about-copy">
-          <span class="eyebrow">Quién te atiende</span>
-          <h2>Experiencia y compromiso con tu salud</h2>
-          <p>MAFER SALUD nace del compromiso de Mayerli Guzmán con el bienestar de las personas y el acompañamiento a quienes necesitan orientación en sus procesos de salud.</p>
-          <p>Como auxiliar de enfermería, cuenta con conocimientos del sector salud y una perspectiva cercana a las necesidades de los pacientes y sus familias.</p>
-          <p>Su propósito es ofrecer orientación, acompañamiento y apoyo en la gestión de trámites de salud, promoviendo un trato humano, responsable y respetuoso.</p>
-          <blockquote>Porque detrás de cada trámite hay una persona que necesita ser escuchada y acompañada.</blockquote>
-          <a class="btn btn-wa" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por un servicio de salud." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Escríbenos por WhatsApp</a>
-        </div>
+    <div class="care-bottom">
+      <article class="care-panel reveal">
+        <h3>Actividades de apoyo</h3>
+        <ul class="check-list">
+          <li>Apoyo en la alimentación.</li>
+          <li>Asistencia en el aseo y cuidado personal.</li>
+          <li>Acompañamiento y compañía en el hogar.</li>
+          <li>Apoyo en la movilidad y desplazamientos dentro del domicilio.</li>
+          <li>Recordatorio y apoyo para la toma de medicamentos previamente formulados, siguiendo las indicaciones establecidas.</li>
+          <li>Apoyo en las actividades básicas de la vida diaria.</li>
+        </ul>
+      </article>
+      <div class="care-limits reveal">
+        <h3>Límites del servicio</h3>
+        <p><strong>Importante:</strong> Este servicio corresponde a cuidado y acompañamiento básico; no sustituye la atención de enfermería ni los servicios médicos especializados.</p>
+        <a class="btn btn-wa btn-lg btn-block" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por el servicio de cuidado domiciliario." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Consultar cuidado domiciliario</a>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <!-- CÓMO TRABAJAMOS -->
-    <section class="section soft" id="como-trabajamos">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Cómo trabajamos</span>
-          <h2>Un proceso claro desde el primer contacto</h2>
-          <p>Conocemos tu necesidad, confirmamos el alcance y acordamos los pasos antes de iniciar.</p>
-        </div>
-        <ol class="steps">
-          <li class="step"><span class="step-num">1</span><h3>Nos cuentas</h3><p>Escríbenos por WhatsApp o usa el formulario. Describe el trámite de forma general.</p></li>
-          <li class="step"><span class="step-num">2</span><h3>Revisamos tu solicitud</h3><p>Te orientamos sobre el tipo de acompañamiento y los requisitos que pueden aplicar.</p></li>
-          <li class="step"><span class="step-num">3</span><h3>Acordamos condiciones</h3><p>Confirmamos modalidad, alcance, condiciones y forma de pago antes de iniciar.</p></li>
-          <li class="step"><span class="step-num">4</span><h3>Te acompañamos</h3><p>Realizamos la gestión acordada y te mantenemos al tanto de los pasos bajo nuestro alcance.</p></li>
-        </ol>
-        <div class="payment-note"><svg class="ico"><use href="#i-card"/></svg><p><strong>Pago por transferencia.</strong> Se acuerda el 50 % para iniciar y el 50 % al finalizar la gestión. Los datos se confirman directamente antes del pago.</p></div>
-      </div>
-    </section>
+<!-- QUIÉN TE ATIENDE -->
+<section class="about" id="mayerli">
+  <div class="container about-grid">
+    <figure class="about-photo reveal">
+      <div class="about-frame"><img src="assets/mayerli-guzman.jpg" srcset="assets/mayerli-guzman-640.jpg 640w, assets/mayerli-guzman.jpg 1000w" sizes="(max-width: 1000px) 92vw, 470px" width="1000" height="1000" decoding="async" alt="Imagen ilustrativa de Mayerli Guzmán, auxiliar de enfermería y responsable de MAFER SALUD" loading="lazy"></div>
+      <figcaption><b>Mayerli Guzmán</b><span>Auxiliar de enfermería</span><small class="img-note">Imagen ilustrativa</small></figcaption>
+    </figure>
+    <div class="about-copy">
+      <span class="eyebrow reveal">Quién te atiende</span>
+      <h2 class="reveal">Experiencia y compromiso <em>con tu salud</em></h2>
+      <p class="reveal">MAFER SALUD nace del compromiso de Mayerli Guzmán con el bienestar de las personas y el acompañamiento a quienes necesitan orientación en sus procesos de salud.</p>
+      <p class="reveal">Como auxiliar de enfermería, cuenta con conocimientos del sector salud y una perspectiva cercana a las necesidades de los pacientes y sus familias.</p>
+      <p class="reveal">Su propósito es ofrecer orientación, acompañamiento y apoyo en la gestión de trámites de salud, promoviendo un trato humano, responsable y respetuoso.</p>
+      <ul class="facts reveal">
+        <li><svg class="ico"><use href="#i-user"/></svg><span><b>Formación</b>Auxiliar de enfermería</span></li>
+        <li><svg class="ico"><use href="#i-pin"/></svg><span><b>Atención presencial</b>Bogotá D. C.</span></li>
+        <li><svg class="ico"><use href="#i-video"/></svg><span><b>Atención virtual</b>Colombia</span></li>
+      </ul>
+      <blockquote class="reveal">Porque detrás de cada trámite hay una persona que necesita ser escuchada y acompañada.</blockquote>
+      <a class="btn btn-wa btn-lg reveal" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por un servicio de salud." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Escríbenos por WhatsApp</a>
+    </div>
+  </div>
+</section>
 
-    <!-- PREGUNTAS -->
-    <section class="section" id="preguntas">
-      <div class="container faq-grid">
-        <div class="section-head">
-          <span class="eyebrow">Información útil</span>
-          <h2>Preguntas frecuentes</h2>
-          <p>¿Tienes otra duda? Escríbenos y te orientamos.</p>
-          <a class="btn btn-ghost" href="https://wa.me/573227678234" data-wa="Hola, tengo una pregunta sobre los servicios de MAFER SALUD." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Hacer una pregunta</a>
-        </div>
-        <div class="faq-list">
-          <details><summary>¿En qué ciudades atiende MAFER SALUD?</summary><p>Tenemos atención presencial en Bogotá D. C. y puedes consultar la atención virtual desde otras ciudades de Colombia.</p></details>
-          <details><summary>¿Pueden garantizar una cita, autorización o cirugía?</summary><p>No. La asignación y aprobación dependen de las entidades responsables. MAFER SALUD brinda acompañamiento en la gestión.</p></details>
-          <details><summary>¿El cuidado domiciliario sustituye servicios médicos?</summary><p>No. Es cuidado y acompañamiento básico. No sustituye la atención de enfermería ni los servicios médicos especializados.</p></details>
-          <details><summary>¿Cómo se realiza el pago?</summary><p>Por transferencia. La forma acordada es 50 % al iniciar y el saldo del 50 % al finalizar. Los datos se comparten directamente una vez se confirman las condiciones.</p></details>
-          <details><summary>¿Qué información debo enviar por WhatsApp?</summary><p>Para la consulta inicial, comparte solo información general y de contacto. No envíes historias clínicas, diagnósticos, claves ni contraseñas por el formulario.</p></details>
-          <details><summary>¿La orientación sobre derechos en salud es asesoría jurídica?</summary><p>No. Es acompañamiento administrativo y orientación general; no reemplaza asesoría jurídica profesional ni representación legal.</p></details>
-        </div>
-      </div>
-    </section>
+<!-- CÓMO TRABAJAMOS -->
+<section class="how" id="como">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Cómo trabajamos</span>
+      <h2>Un proceso claro <em>desde el primer contacto</em></h2>
+      <p>Conocemos tu necesidad, confirmamos el alcance y acordamos los pasos antes de iniciar.</p>
+    </div>
+    <ol class="steps">
+      <li class="step reveal"><span class="step-num">1</span><h3>Nos cuentas</h3><p>Escríbenos por WhatsApp o usa el formulario. Describe el trámite de forma general.</p></li>
+      <li class="step reveal"><span class="step-num">2</span><h3>Revisamos tu solicitud</h3><p>Te orientamos sobre el tipo de acompañamiento y los requisitos que pueden aplicar.</p></li>
+      <li class="step reveal"><span class="step-num">3</span><h3>Acordamos condiciones</h3><p>Confirmamos modalidad, alcance, condiciones y forma de pago antes de iniciar.</p></li>
+      <li class="step reveal"><span class="step-num">4</span><h3>Te acompañamos</h3><p>Realizamos la gestión acordada y te mantenemos al tanto de los pasos bajo nuestro alcance.</p></li>
+    </ol>
+    <div class="pay reveal"><svg class="ico"><use href="#i-card"/></svg><p><strong>Pago por transferencia.</strong> Se acuerda el 50 % para iniciar y el 50 % al finalizar la gestión. Los datos se confirman directamente antes del pago.</p></div>
+  </div>
+</section>
 
-    <!-- CONTACTO -->
-    <section class="section contact" id="contacto">
-      <div class="container contact-grid">
-        <aside class="contact-panel">
-          <span class="eyebrow">Contacto directo</span>
-          <h2>Estamos para orientarte</h2>
-          <p>Escríbenos para consultar por gestiones de salud o cuidado domiciliario.</p>
-          <a class="contact-wa" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por un servicio de salud." target="_blank" rel="noopener">
-            <svg class="ico"><use href="#i-wa"/></svg>
-            <span><small>WhatsApp</small>+57 322 767 8234</span>
-          </a>
-          <dl class="contact-facts">
-            <div><dt>Atención</dt><dd>Bogotá D. C. presencial · Colombia virtual</dd></div>
-            <div><dt>Punto de atención</dt><dd>La dirección y el horario del punto de atención se confirman por WhatsApp antes de una visita.</dd></div>
-          </dl>
-        </aside>
-        <form class="contact-form" id="contact-form" novalidate>
+<!-- PREGUNTAS -->
+<section class="faq" id="preguntas">
+  <div class="container faq-grid">
+    <div class="section-head reveal">
+      <span class="eyebrow">Información útil</span>
+      <h2>Preguntas <em>frecuentes</em></h2>
+      <p>¿Tienes otra duda? Escríbenos y te orientamos.</p>
+      <a class="btn btn-outline" href="https://wa.me/573227678234" data-wa="Hola, tengo una pregunta sobre los servicios de MAFER SALUD." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Hacer una pregunta</a>
+    </div>
+    <div class="faq-list reveal">
+      <details><summary>¿En qué ciudades atiende MAFER SALUD?</summary><p>Tenemos atención presencial en Bogotá D. C. y puedes consultar la atención virtual desde otras ciudades de Colombia.</p></details>
+      <details><summary>¿Pueden garantizar una cita, autorización o cirugía?</summary><p>No. La asignación y aprobación dependen de las entidades responsables. MAFER SALUD brinda acompañamiento en la gestión.</p></details>
+      <details><summary>¿El cuidado domiciliario sustituye servicios médicos?</summary><p>No. Es cuidado y acompañamiento básico. No sustituye la atención de enfermería ni los servicios médicos especializados.</p></details>
+      <details><summary>¿Cómo se realiza el pago?</summary><p>Por transferencia. La forma acordada es 50 % al iniciar y el saldo del 50 % al finalizar. Los datos se comparten directamente una vez se confirman las condiciones.</p></details>
+      <details><summary>¿Qué información debo enviar por WhatsApp?</summary><p>Para la consulta inicial, comparte solo información general y de contacto. No envíes historias clínicas, diagnósticos, claves ni contraseñas por el formulario.</p></details>
+      <details><summary>¿La orientación sobre derechos en salud es asesoría jurídica?</summary><p>No. Es acompañamiento administrativo y orientación general; no reemplaza asesoría jurídica profesional ni representación legal.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contact" id="contacto">
+  <div class="container contact-inner">
+    <div class="contact-side reveal">
+      <span class="eyebrow light">Contacto directo</span>
+      <h2>Estamos para <em>orientarte</em></h2>
+      <p>Escríbenos para consultar por gestiones de salud o cuidado domiciliario.</p>
+      <dl class="contact-facts">
+        <div><dt>Atención</dt><dd>Bogotá D. C. presencial · Colombia virtual</dd></div>
+        <div><dt>Punto de atención</dt><dd>La dirección y el horario del punto de atención se confirman por WhatsApp antes de una visita.</dd></div>
+      </dl>
+      <a class="contact-wa" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por un servicio de salud." target="_blank" rel="noopener">
+      <span class="contact-wa-ico"><svg class="ico"><use href="#i-wa"/></svg></span>
+      <span class="contact-wa-text"><small>Escríbenos por WhatsApp</small>+57 322 767 8234</span>
+      <svg class="ico go"><use href="#i-arrow"/></svg>
+    </a>
+    </div>
+        <form class="contact-form reveal" id="contact-form" novalidate>
           <h3>Prepara tu mensaje</h3>
           <p class="form-intro">Al enviar el formulario, se abrirá WhatsApp con un mensaje listo para que lo revises y envíes.</p>
           <div class="form-grid">
@@ -269,28 +324,24 @@
           <button class="btn btn-wa btn-lg btn-block" type="submit"><svg class="ico"><use href="#i-wa"/></svg> Continuar por WhatsApp</button>
           <div class="status" id="form-status" role="status" aria-live="polite"></div>
         </form>
-      </div>
-    </section>
-  </main>
+  </div>
+</section>
+</main>
 
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-top">
-        <a class="brand on-dark" href="#inicio"><svg class="brand-mark" aria-hidden="true"><use href="#i-logo"/></svg><span class="brand-text">MAFER SALUD<small>Gestión y acompañamiento en salud</small></span></a>
-        <nav class="footer-links" aria-label="Enlaces del pie de página">
-          <a href="#servicios">Servicios</a><a href="#cuidado">Cuidado en casa</a><a href="#mayerli">Quién te atiende</a><a href="#preguntas">Preguntas</a><a href="privacidad.html">Privacidad</a><a href="terminos.html">Condiciones</a>
-        </nav>
-        <a class="footer-wa" href="https://wa.me/573227678234" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> WhatsApp: +57 322 767 8234</a>
-      </div>
-      <p class="footer-note">MAFER SALUD ofrece orientación y acompañamiento administrativo. Los resultados de citas, autorizaciones y trámites dependen de las entidades responsables.</p>
-      <p class="footer-copy">© 2026 MAFER SALUD · Bogotá D. C., Colombia</p>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <a class="brand on-dark" href="#inicio" aria-label="MAFER SALUD, inicio"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#logo"/></svg><span class="wordmark"><b>MAFER</b><i>SALUD</i></span></a>
+      <nav class="footer-links" aria-label="Pie de página"><a href="#servicios">Servicios</a><a href="#cuidado">Cuidado en casa</a><a href="#mayerli">Quién te atiende</a><a href="#preguntas">Preguntas</a><a href="privacidad.html">Privacidad</a><a href="terminos.html">Condiciones</a></nav>
     </div>
-  </footer>
+    <p class="footer-note">MAFER SALUD ofrece orientación y acompañamiento administrativo. Los resultados de citas, autorizaciones y trámites dependen de las entidades responsables.</p>
+    <p class="footer-copy">© 2026 MAFER SALUD · Bogotá D. C., Colombia</p>
+  </div>
+</footer>
 
-  <!-- WhatsApp: botón flotante (escritorio) y barra fija (celular) -->
-  <a class="wa-float" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por un servicio de salud." target="_blank" rel="noopener" aria-label="Consultar con MAFER SALUD por WhatsApp"><svg class="ico"><use href="#i-wa"/></svg><span>¿Hablamos?</span></a>
-  <div class="mobile-bar"><a class="btn btn-wa btn-block" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por un servicio de salud." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Escribir por WhatsApp</a></div>
+<a class="wa-float" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por un servicio de salud." target="_blank" rel="noopener" aria-label="Escribir a MAFER SALUD por WhatsApp"><svg class="ico"><use href="#i-wa"/></svg><span>¿Hablamos?</span></a>
+<div class="mobile-bar"><a class="btn btn-wa btn-block" href="https://wa.me/573227678234" data-wa="Hola, quiero consultar por un servicio de salud." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg> Escribir por WhatsApp</a></div>
 
-  <script src="assets/mafer-salud.js" defer></script>
+<script src="assets/mafer-salud.js" defer></script>
 </body>
 </html>

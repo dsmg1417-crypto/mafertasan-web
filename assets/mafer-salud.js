@@ -3,24 +3,62 @@
   const WA_NUMBER = '573227678234';
   const waLink = text => `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
 
-  // Enlaces de WhatsApp con mensaje preparado
+  // Enlaces de WhatsApp con mensaje preparado según la necesidad o el servicio
   document.querySelectorAll('[data-wa]').forEach(a => { a.href = waLink(a.dataset.wa); });
-  document.querySelectorAll('[data-wa-service]').forEach(a => {
-    a.href = waLink(`Hola, quiero consultar por el servicio: ${a.dataset.waService}.`);
-  });
 
-  // Menú en celular
-  const toggle = document.querySelector('.nav-toggle');
-  const menu = document.getElementById('menu');
-  if (toggle && menu) {
-    const setOpen = open => {
-      menu.classList.toggle('open', open);
-      toggle.setAttribute('aria-expanded', String(open));
-      toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
-    };
-    toggle.addEventListener('click', () => setOpen(!menu.classList.contains('open')));
-    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
+  // Aparición suave al desplazar (se desactiva con "reducir movimiento")
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const groups = new Map();
+  document.querySelectorAll('.reveal').forEach(el => {
+    const parent = el.parentElement;
+    const i = groups.get(parent) || 0;
+    el.style.setProperty('--d', Math.min(i * 0.07, 0.35).toFixed(2) + 's');
+    groups.set(parent, i + 1);
+  });
+  const targets = document.querySelectorAll('.reveal, .steps');
+  if (reduce || !('IntersectionObserver' in window)) {
+    targets.forEach(el => el.classList.add('in'));
+  } else {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        // Visible, o ya superado al desplazar rápido: se muestra y no se vuelve a ocultar
+        if (e.isIntersecting || e.boundingClientRect.top < 0) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+    targets.forEach(el => io.observe(el));
+    // Respaldo liviano: si un desplazamiento muy rápido salta una sección, se muestra igual
+    let timer = null;
+    window.addEventListener('scroll', () => {
+      if (timer) return;
+      timer = setTimeout(() => {
+        timer = null;
+        document.querySelectorAll('.reveal:not(.in), .steps:not(.in)').forEach(el => {
+          if (el.getBoundingClientRect().top < window.innerHeight) { el.classList.add('in'); io.unobserve(el); }
+        });
+      }, 150);
+    }, { passive: true });
+  }
+
+  // Franja de servicios: botón de pausa y pausa automática fuera de pantalla
+  const ribbon = document.querySelector('.ribbon');
+  if (ribbon) {
+    const btn = ribbon.querySelector('.ribbon-toggle');
+    if (btn) {
+      btn.addEventListener('click', () => {
+        const paused = ribbon.classList.toggle('is-paused');
+        btn.setAttribute('aria-pressed', String(paused));
+        btn.setAttribute('aria-label', paused ? 'Reanudar el movimiento de la franja' : 'Pausar el movimiento de la franja');
+      });
+    }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([e]) => ribbon.classList.toggle('is-offscreen', !e.isIntersecting)).observe(ribbon);
+    }
+  }
+
+  // Sombra de la cabecera al desplazar
+  const header = document.querySelector('.site-header');
+  if (header) {
+    window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 10), { passive: true });
   }
 
   // Formulario: no guarda datos, solo prepara un mensaje en WhatsApp
@@ -59,6 +97,8 @@
     status.className = 'status';
     status.textContent = 'WhatsApp se abrió con el mensaje preparado. Revísalo y pulsa Enviar para compartirlo.';
   });
-  form.querySelectorAll('[required]').forEach(el => el.addEventListener('input', () => el.removeAttribute('aria-invalid')));
-  form.querySelectorAll('[required]').forEach(el => el.addEventListener('change', () => el.removeAttribute('aria-invalid')));
+  form.querySelectorAll('[required]').forEach(el => {
+    el.addEventListener('input', () => el.removeAttribute('aria-invalid'));
+    el.addEventListener('change', () => el.removeAttribute('aria-invalid'));
+  });
 })();
